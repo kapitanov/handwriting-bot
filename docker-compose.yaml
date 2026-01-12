@@ -1,0 +1,9 @@
+version: "2"
+services:
+    handwritingbot:
+        image: handwriting-bot:latest
+        build:
+            context: .
+        container_name: handwritingbot
+        env_file: ./.env
+        restart: always
